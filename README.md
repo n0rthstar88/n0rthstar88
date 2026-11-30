@@ -1,8 +1,13 @@
 # Hi, I'm James
 
-I build and run HuffLabs, my homelab, and the tools that keep it running. I work across virtualization, storage, networking and security, and I like systems that are boring to operate: monitored, backed up, documented and locked down by default.
+I design, build and operate self-hosted infrastructure, and write the software that automates it. My work centers on HuffLabs, a homelab I run to production standards: Linux and Proxmox virtualization, ZFS storage, networking, identity and monitoring, with every change documented and reversible.
 
-Lately that means AI agents that fix known problems safely behind guardrails, a self-hosted manager for my media library, and Linux desktop apps for my own setup.
+**Focus areas**
+- **Infrastructure:** Proxmox VE, LXC, Docker, TrueNAS/ZFS, DNS, reverse proxies, Tailscale and Cloudflare
+- **Reliability:** observability with Checkmk, change-based alerting, scheduled backups and recovery runbooks
+- **Security:** single sign-on, least-privilege access, default-deny firewalls and secrets encrypted at rest
+- **Software:** TypeScript, Python, Go and Bash, with automated tests and versioned releases
+- **AI operations:** agents that triage and remediate incidents through allowlists and audited guardrails
 
 🌐 [hufflabs.dev](https://hufflabs.dev) · 📫 [james@hufflabs.dev](mailto:james@hufflabs.dev)
 
