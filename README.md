@@ -2,28 +2,20 @@
 
 I design, build and operate self-hosted infrastructure, and write the software that automates it. My work centers on HuffLabs, a homelab I run to production standards: Linux and Proxmox virtualization, ZFS storage, networking, identity and monitoring, with every change documented and reversible.
 
-**Focus areas**
-- **Infrastructure:** Proxmox VE, LXC, Docker, TrueNAS/ZFS, DNS, reverse proxies, Tailscale and Cloudflare
-- **Reliability:** observability with Checkmk, change-based alerting, scheduled backups and recovery runbooks
-- **Security:** single sign-on, least-privilege access, default-deny firewalls and secrets encrypted at rest
-- **Software:** TypeScript, Python, Go and Bash, with automated tests and versioned releases
-- **AI operations:** agents that triage and remediate incidents through allowlists and audited guardrails
-
 🌐 [hufflabs.dev](https://hufflabs.dev) · 📫 [james@hufflabs.dev](mailto:james@hufflabs.dev)
 
 ## HuffLabs, my homelab
 
 A self-hosted environment I designed, secured and run day to day.
 
-| Area | What I run |
+| Area | What I run and build |
 |---|---|
-| Virtualization | Proxmox VE with LXC containers and VMs, Docker |
-| Storage and backups | TrueNAS SCALE with ZFS, scheduled guest backups, encrypted restic backups |
+| Infrastructure | Proxmox VE with LXC containers and VMs, Docker, TrueNAS SCALE with ZFS |
 | Networking | Self-hosted DNS with filtering, reverse proxy with TLS, Tailscale, Cloudflare Tunnels |
-| Identity and security | Authentik single sign-on, role-based firewall rules, fail2ban, recurring security audits |
-| Monitoring | Checkmk, plus a [Python watchdog](https://github.com/n0rthstar88/homelab-watchdog) I built that sends alerts and takes commands in Discord |
-| AI agents | An [on-call agent](https://github.com/n0rthstar88/homelab-oncall-agent) for critical alerts: known problems get an allowlisted fix, and anything else goes to AI triage, limited by a gatekeeper that logs every command and rate-limits fixes |
-| Automation | Python, Bash, Lua, Go, systemd |
+| Reliability | Checkmk observability, a [Python watchdog](https://github.com/n0rthstar88/homelab-watchdog) I built with change-based alerts and commands in Discord, scheduled guest backups and encrypted restic backups |
+| Security | Authentik single sign-on, least-privilege access, default-deny firewall rules by role, fail2ban, secrets encrypted at rest, recurring security audits |
+| AI operations | An [on-call agent](https://github.com/n0rthstar88/homelab-oncall-agent) for critical alerts: known problems get an allowlisted fix, and anything else goes to AI triage, limited by a gatekeeper that logs every command and rate-limits fixes |
+| Software | TypeScript, Python, Go, Lua and Bash, with automated tests and versioned releases; systemd services |
 | Operations | Runbooks, incident write-ups and disaster recovery documentation |
 
 Almost all of it runs on one GMKtec M6 Ultra mini PC (Ryzen 5 7640HS, 64 GB DDR5) in a 22U rack. Nothing on my home network is open to the internet: public sites come in through Cloudflare Tunnels, and I reach everything else over Tailscale.
