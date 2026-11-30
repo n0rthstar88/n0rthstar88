@@ -35,6 +35,11 @@ Almost all of it runs on one GMKtec M6 Ultra mini PC (Ryzen 5 7640HS, 64 GB DDR5
 
 ## Projects
 
+- [Brigarr](https://github.com/n0rthstar88/brigarr): a self-hosted manager for my home media library on top of Sonarr, Radarr, Prowlarr, SABnzbd and Jellyfin, with every change previewed and backed up first (screenshots use example data)
+
+  <a href="assets/projects/brigarr-review.webp"><img align="top" src="assets/projects/brigarr-review.webp" width="370" alt="Brigarr's setup wizard reviewing every folder and library it will add before applying, with example data"></a>
+  <a href="assets/projects/brigarr-library.webp"><img align="top" src="assets/projects/brigarr-library.webp" width="370" alt="Brigarr's admin library sorted into Movies, Shows, Anime and Kids, with example titles"></a>
+
 - [Homelab On-Call Agent](https://github.com/n0rthstar88/homelab-oncall-agent): self-healing monitoring for Proxmox and Checkmk, with AI triage behind a security gatekeeper
 
   <a href="assets/projects/oncall-triage.webp"><img align="top" src="assets/projects/oncall-triage.webp" width="480" alt="On-call agent triage report in Discord, with example host names"></a>
