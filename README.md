@@ -1,6 +1,8 @@
 # Hi, I'm James
 
-I'm a Technical Support Lead at Vero Networks, a fiber internet provider. At home I run a homelab and build the tools that keep it running, from monitoring agents to Linux desktop apps. I'm looking for systems administration, infrastructure engineering and agentic AI roles.
+I build and run HuffLabs, my homelab, and the tools that keep it running. I work across virtualization, storage, networking and security, and I like systems that are boring to operate: monitored, backed up, documented and locked down by default.
+
+Lately that means AI agents that fix known problems safely behind guardrails, a self-hosted manager for my media library, and Linux desktop apps for my own setup.
 
 🌐 [hufflabs.dev](https://hufflabs.dev) · 📫 [james@hufflabs.dev](mailto:james@hufflabs.dev)
 
